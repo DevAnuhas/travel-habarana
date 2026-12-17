@@ -370,7 +370,7 @@ export function newInquiryCustomerTemplate(
             <ul>
               <li><strong>Email:</strong> ${siteConfig.contact.email}</li>
               <li><strong>Phone:</strong> ${siteConfig.contact.phone}</li>
-              <li><strong>WhatsApp:</strong> ${siteConfig.contact.phone}</li>
+              <li><strong>WhatsApp:</strong> ${siteConfig.contact.whatsapp}</li>
             </ul>
           </div>
           
