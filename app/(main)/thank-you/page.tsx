@@ -47,7 +47,7 @@ export default function ThankYouPage() {
                     aria-label="WhatsApp"
                     className="text-primary hover:underline"
                   >
-                    {siteConfig.contact.whatsapp}
+                    {siteConfig.contact.phone}
                   </a>{" "}
                   <br />
                   Email:{" "}

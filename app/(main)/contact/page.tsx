@@ -94,7 +94,7 @@ export default function ContactPage() {
                           href={siteConfig.links.whatsapp}
                           className="text-gray-600 hover:text-primary hover:underline"
                         >
-                          {siteConfig.contact.whatsapp}
+                          {siteConfig.contact.phone}
                         </a>
                       </div>
                     </div>
